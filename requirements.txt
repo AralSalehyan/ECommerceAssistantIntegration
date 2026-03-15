@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic-settings
+openai
+redis
+cryptography
+tenacity
+slowapi
+pytest
+pytest-asyncio

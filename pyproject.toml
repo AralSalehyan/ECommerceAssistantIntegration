@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "shopify-ops-copilot"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "cryptography",
+    "fastapi",
+    "httpx",
+    "openai",
+    "pydantic-settings",
+    "redis",
+    "slowapi",
+    "tenacity",
+    "uvicorn[standard]",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "ruff",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.uv]
+package = false
